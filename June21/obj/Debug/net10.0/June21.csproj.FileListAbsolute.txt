@@ -1,0 +1,14 @@
+/workspaces/codespaces-blank/June21/bin/Debug/net10.0/June21
+/workspaces/codespaces-blank/June21/bin/Debug/net10.0/June21.deps.json
+/workspaces/codespaces-blank/June21/bin/Debug/net10.0/June21.runtimeconfig.json
+/workspaces/codespaces-blank/June21/bin/Debug/net10.0/June21.dll
+/workspaces/codespaces-blank/June21/bin/Debug/net10.0/June21.pdb
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.AssemblyInfoInputs.cache
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.AssemblyInfo.cs
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.csproj.CoreCompileInputs.cache
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.dll
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/refint/June21.dll
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.pdb
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/June21.genruntimeconfig.cache
+/workspaces/codespaces-blank/June21/obj/Debug/net10.0/ref/June21.dll
